@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="topRounded" parent="">
+        <item name="cornerSizeTopLeft">80dp</item>
+        <item name="cornerSizeTopRight">80dp</item>
+    </style>
+
+    <style name="Theme.FifaDex" parent="Base.Theme.FifaDex" />
+</resources>

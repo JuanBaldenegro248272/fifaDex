@@ -1,0 +1,18 @@
+juan.rascon.fifadex
+color black
+color red
+color white
+drawable foto
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id ivPerfilJugador
+id main
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base_Theme_FifaDex
+style Theme_FifaDex
+style topRounded
+xml backup_rules
+xml data_extraction_rules

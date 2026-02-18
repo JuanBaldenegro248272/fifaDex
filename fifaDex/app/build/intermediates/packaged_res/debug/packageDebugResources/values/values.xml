@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="red">#DC052D</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">fifaDex</string>
+    <style name="Theme.FifaDex" parent="Base.Theme.FifaDex"/>
+    <style name="topRounded" parent="">
+        <item name="cornerSizeTopLeft">80dp</item>
+        <item name="cornerSizeTopRight">80dp</item>
+    </style>
+</resources>
